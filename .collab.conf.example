@@ -1,0 +1,20 @@
+# Daily Collaboration Brief Configuration Example
+# Copy this file to .collab.conf and customize as needed
+
+# Enable or disable colored output (true/false)
+ENABLE_COLORS=true
+
+# Maximum number of commits to display per repository
+MAX_COMMITS=5
+
+# Maximum number of TODOs to display per repository
+MAX_TODOS=10
+
+# Enable logging (true/false)
+ENABLE_LOGGING=false
+
+# Log file path (used when ENABLE_LOGGING=true)
+LOG_FILE="/tmp/daily-collab-brief.log"
+
+# Note: To use this config file, run:
+# ./daily-collab-brief.sh --config .collab.conf
